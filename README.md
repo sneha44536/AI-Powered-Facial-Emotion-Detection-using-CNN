@@ -113,10 +113,8 @@ The YOLOv8 model significantly enhanced the overall efficiency, speed, and relia
 - Human Detection Systems
 - Smart City Applications
 - Real-Time Monitoring Systems
-
 ---
 # Future Enhancements
-
 - Face recognition with names
 - Attendance management system
 - GPU acceleration
@@ -126,11 +124,8 @@ The YOLOv8 model significantly enhanced the overall efficiency, speed, and relia
 - Video recording system
 - AI analytics dashboard
 ---
-
 # Installation
-
 ## Install Required Libraries
-
 ```bash
 pip install ultralytics
 pip install opencv-python
